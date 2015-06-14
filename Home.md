@@ -1,4 +1,4 @@
 # Metadata
 
-Tex metadata
-Tim metadata
+[Tex metadata](Tex-metadata)
+[Tim metadata](Tim-metadata)
