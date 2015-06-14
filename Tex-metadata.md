@@ -46,7 +46,7 @@ Possible values in the meta file for tex format (used in Final Fantasy VII and V
 * unknown10: **VARIES**
 * [only for version >= 2] unknown11: **VARIES**
 
-## Pixel format
+### Pixel format
 
 Always 0 if paletted, the following values else:
 
